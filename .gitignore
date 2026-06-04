@@ -45,3 +45,6 @@ xcuserdata/
 .envrc
 
 scripts/release_notes/data.json
+
+# Local experiment artifacts
+outputs/
